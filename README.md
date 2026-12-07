@@ -10,9 +10,9 @@
 
 | Member | Part of the work owned | Notebooks | Approach-log rows |
 |---|---|---|---|
-| | | | |
-| | | | |
-| | | | |
+| Arsum Javaid| | | |
+| Kunal Pidiha| | | |
+| Divyanshi Sethi| | | |
 | | | | |
 
 ## How to run
